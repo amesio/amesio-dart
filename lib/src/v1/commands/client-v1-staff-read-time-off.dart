@@ -1,0 +1,27 @@
+// Copyright (c) Amesio <support@amesio.com>
+
+/// List the time off the calling app wrote.
+
+import '../command.dart';
+
+/// List the time off the calling app wrote.
+///
+/// See: https://amesio.com/business/docs/api/operation/client.v1.staff.listStaffTimeOff
+class ClientV1StaffReadTimeOffCommand extends Command {
+  /// Create a new [ClientV1StaffReadTimeOffCommand].
+  ///
+  /// [headers] are extra request headers; the client's `apiKey` or `accessToken` authenticates.
+  /// [params] are path parameters.
+  /// [query] are query string parameters.
+  ClientV1StaffReadTimeOffCommand({
+    Map<String, String> headers = const {},
+    Map<String, String>? params,
+    Map<String, dynamic>? query,
+  }) : super(
+          path: '/v1/workspaces/{workspaceId}/staff/time-off',
+          method: 'get',
+          headers: headers,
+          params: params,
+          query: query,
+        );
+}

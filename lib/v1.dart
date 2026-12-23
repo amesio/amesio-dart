@@ -1,0 +1,51 @@
+/// Amesio SDK for Dart, API version v1.
+///
+/// Import this library to stay on v1 when a later API version ships;
+/// `package:amesio/amesio.dart` gives the latest one.
+library;
+
+export 'src/v1/client.dart';
+export 'src/v1/command.dart';
+export 'src/v1/errors.dart';
+export 'src/v1/commands/client-v1-apps-cancel-added-event.dart';
+export 'src/v1/commands/client-v1-apps-update-added-event.dart';
+export 'src/v1/commands/client-v1-events-create-event.dart';
+export 'src/v1/commands/client-v1-events-create-event-invite.dart';
+export 'src/v1/commands/client-v1-finance-read-invoice-summary.dart';
+export 'src/v1/commands/client-v1-finance-read-invoice-summaries.dart';
+export 'src/v1/commands/client-v1-finance-read-workspace-payments.dart';
+export 'src/v1/commands/client-v1-staff-read-time-off.dart';
+export 'src/v1/commands/client-v1-staff-remove-time-off.dart';
+export 'src/v1/commands/client-v1-staff-upsert-time-off.dart';
+export 'src/v1/commands/client-v1-users-whoami.dart';
+export 'src/v1/commands/client-v1-webhooks-create-one.dart';
+export 'src/v1/commands/client-v1-webhooks-delete-one.dart';
+export 'src/v1/commands/client-v1-webhooks-read-one.dart';
+export 'src/v1/commands/client-v1-webhooks-read-deliveries.dart';
+export 'src/v1/commands/client-v1-webhooks-read-many.dart';
+export 'src/v1/commands/client-v1-webhooks-replay-delivery.dart';
+export 'src/v1/commands/client-v1-webhooks-rotate-secret.dart';
+export 'src/v1/commands/client-v1-webhooks-test-one.dart';
+export 'src/v1/commands/client-v1-webhooks-update-one.dart';
+export 'src/v1/commands/client-v1-workspaces-approve-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-archive-client.dart';
+export 'src/v1/commands/client-v1-workspaces-cancel-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-check-in-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-create-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-create-client.dart';
+export 'src/v1/commands/client-v1-workspaces-read-one.dart';
+export 'src/v1/commands/client-v1-workspaces-list-service-types.dart';
+export 'src/v1/commands/client-v1-workspaces-read-workspace-bookings.dart';
+export 'src/v1/commands/client-v1-workspaces-read-client-bookings.dart';
+export 'src/v1/commands/client-v1-workspaces-list-clients.dart';
+export 'src/v1/commands/client-v1-workspaces-list-slots.dart';
+export 'src/v1/commands/client-v1-workspaces-read-workspace-staff.dart';
+export 'src/v1/commands/client-v1-workspaces-mark-no-show.dart';
+export 'src/v1/commands/client-v1-workspaces-read-booking-timeline.dart';
+export 'src/v1/commands/client-v1-workspaces-read-service-type.dart';
+export 'src/v1/commands/client-v1-workspaces-read-workspace-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-read-client.dart';
+export 'src/v1/commands/client-v1-workspaces-reject-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-reschedule-booking.dart';
+export 'src/v1/commands/client-v1-workspaces-update-client.dart';
+export 'src/v1/commands/client-v1-workspaces-upsert-client.dart';

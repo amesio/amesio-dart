@@ -1,0 +1,16 @@
+name: amesio
+description: Dart SDK for the Amesio API
+version: 1.0.8
+homepage: https://amesio.com/business/docs/sdks/dart
+repository: https://github.com/amesio/amesio-dart
+issue_tracker: https://github.com/amesio/amesio-dart/issues
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  http: 1.6.0
+
+dev_dependencies:
+  lints: 6.1.0
+  test: 1.33.0
